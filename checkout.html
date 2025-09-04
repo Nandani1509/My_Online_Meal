@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - My Online Meal</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">MyOnlineMeal</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+    <li><a href="login.html" id="login-link">Login</a></li>
+    <li><a href="signup.html" id="signup-link">Signup</a></li>
+  </ul>
+</nav>
+
+
+  <!-- Checkout Section -->
+  <section class="checkout-section container">
+    <h1>Checkout</h1>
+    
+    <form class="checkout-form">
+      <!-- Delivery Info -->
+      <div class="form-group">
+        <h2>Delivery Details</h2>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Phone Number" required>
+        <input type="text" placeholder="Address Line 1" required>
+        <input type="text" placeholder="Address Line 2">
+        <input type="text" placeholder="City" required>
+        <input type="text" placeholder="Pincode" required>
+      </div>
+
+      <!-- Payment -->
+      <div class="form-group">
+        <h2>Payment Method</h2>
+        <label><input type="radio" name="payment" value="cod" checked> Cash on Delivery</label><br>
+        <label><input type="radio" name="payment" value="card"> Credit/Debit Card</label><br>
+        <label><input type="radio" name="payment" value="upi"> UPI</label>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="order-summary">
+        <h2>Order Summary</h2>
+        <p><strong>Total Items:</strong> <span id="summary-items">0</span></p>
+        <p><strong>Total Price:</strong> ₹<span id="summary-price">0</span></p>
+      </div>
+
+      <!-- Place Order -->
+      <button type="submit" class="place-order-btn">Place Order</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 MyOnlineMeal. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

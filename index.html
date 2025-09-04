@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Online Meal</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+ <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">MyOnlineMeal</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+    <li><a href="login.html" id="login-link">Login</a></li>
+    <li><a href="signup.html" id="signup-link">Signup</a></li>
+  </ul>
+</nav>
+
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Delicious Food Delivered Fast</h1>
+    <p>Order your favorite meals with just a click!</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+  </section>
+
+  <!-- Featured Meals Section -->
+<section id="menu" class="featured-meals">
+  <h2>Our Popular Meals</h2>
+  <div class="meals-container">
+    <div class="meal-card">
+      <img src="assets/images/pizza.jpg" alt="Pizza">
+      <h3>Cheesy Pizza</h3>
+      <p>₹299</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="meal-card">
+      <img src="assets/images/burger.jpg" alt="Burger">
+      <h3>Classic Burger</h3>
+      <p>₹199</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="meal-card">
+      <img src="assets/images/thali.jpg" alt="Indian Thali">
+      <h3>Indian Thali</h3>
+      <p>₹249</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="meal-card">
+      <img src="assets/images/pasta.jpg" alt="Pasta">
+      <h3>Creamy Pasta</h3>
+      <p>₹229</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </div>
+</section>
+<!-- Why Choose Us Section -->
+<section class="why-choose-us">
+  <h2>Why Choose Us?</h2>
+  <div class="features-container">
+    <div class="feature-card">
+      <img src="assets/icons/delivery.png" alt="Fast Delivery">
+      <h3>Fast Delivery</h3>
+      <p>Get your meals delivered to your doorstep in no time.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="assets/icons/fresh.png" alt="Fresh Food">
+      <h3>Fresh & Healthy</h3>
+      <p>We use only the freshest ingredients for every meal.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="assets/icons/affordable.png" alt="Affordable Prices">
+      <h3>Affordable Prices</h3>
+      <p>Delicious food that doesn’t burn a hole in your pocket.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="assets/icons/star.png" alt="Trusted">
+      <h3>Trusted by Many</h3>
+      <p>Thousands of happy customers across the city.</p>
+    </div>
+  </div>
+</section>
+<!-- Testimonials Section -->
+<section class="testimonials">
+  <h2>What Our Customers Say</h2>
+  <div class="testimonials-container">
+    <div class="testimonial-card">
+      <img src="assets/images/user1.jpg" alt="Customer 1">
+      <h3>Stella</h3>
+      <p class="review">"The pizza was so cheesy and delicious! Delivery was quick too."</p>
+      <span class="stars">⭐⭐⭐⭐⭐</span>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="assets/images/user2.jpg" alt="Customer 2">
+      <h3>Priya Mehta</h3>
+      <p class="review">"Loved the Indian Thali! Tasted just like home-cooked food."</p>
+      <span class="stars">⭐⭐⭐⭐⭐</span>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="assets/images/user3.jpg" alt="Customer 3">
+      <h3>Rohan Verma</h3>
+      <p class="review">"Affordable, tasty, and fresh. My go-to food delivery app now!"</p>
+      <span class="stars">⭐⭐⭐⭐</span>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Menu Section -->
+<section class="menu-section" id="menu">
+  <h1>Our Menu</h1>
+  <div class="menu-grid">
+
+    <!-- 🍕 Pizzas -->
+    <div class="menu-card" data-name="Margherita Pizza" data-price="299">
+      <img src="assets/images/pizza.jpg" alt="Pizza">
+      <div class="info">
+        <h3>Margherita Pizza</h3>
+        <p>Classic delight with 100% real mozzarella cheese</p>
+        <p class="price">₹299</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-name="Farmhouse Pizza" data-price="399">
+      <img src="assets/images/farmhouse-pizza.jpg" alt="Farmhouse Pizza">
+      <div class="info">
+        <h3>Farmhouse Pizza</h3>
+        <p>Loaded with fresh veggies and mozzarella cheese</p>
+        <p class="price">₹399</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🍔 Burgers -->
+    <div class="menu-card" data-name="Veg Burger" data-price="149">
+      <img src="assets/images/burger.jpg" alt="Burger">
+      <div class="info">
+        <h3>Veg Burger</h3>
+        <p>Crispy veg patty with fresh lettuce and mayo</p>
+        <p class="price">₹149</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-name="Veggie Wrap" data-price="159">
+  <img src="assets/images/veggie-wrap.jpg" alt="Veggie Wrap">
+  <div class="info">
+    <h3>Veggie Wrap</h3>
+    <p>Fresh veggies, paneer & spices wrapped in a soft tortilla</p>
+    <p class="price">₹159</p>
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+</div>
+
+
+    <!-- 🍝 Pasta -->
+    <div class="menu-card" data-name="Pasta Alfredo" data-price="249">
+      <img src="assets/images/pasta.jpg" alt="Pasta">
+      <div class="info">
+        <h3>Pasta Alfredo</h3>
+        <p>Creamy Alfredo pasta with cheese and herbs</p>
+        <p class="price">₹249</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-name="Pasta Arrabiata" data-price="229">
+      <img src="assets/images/pasta-red.jpg" alt="Pasta Arrabiata">
+      <div class="info">
+        <h3>Pasta Arrabiata</h3>
+        <p>Spicy tomato-based pasta with Italian herbs</p>
+        <p class="price">₹229</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🥗 Starters -->
+    <div class="menu-card" data-name="French Fries" data-price="99">
+      <img src="assets/images/fries.jpg" alt="Fries">
+      <div class="info">
+        <h3>French Fries</h3>
+        <p>Golden crispy fries served with ketchup</p>
+        <p class="price">₹99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-name="Paneer Tikka" data-price="199">
+      <img src="assets/images/paneer.jpg" alt="Paneer Tikka">
+      <div class="info">
+        <h3>Paneer Tikka</h3>
+        <p>Grilled cottage cheese marinated in spices</p>
+        <p class="price">₹199</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🍰 Desserts -->
+    <div class="menu-card" data-name="Chocolate Brownie" data-price="129">
+      <img src="assets/images/brownie.jpg" alt="Brownie">
+      <div class="info">
+        <h3>Chocolate Brownie</h3>
+        <p>Rich gooey brownie topped with choco sauce</p>
+        <p class="price">₹129</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-name="Ice Cream Sundae" data-price="149">
+      <img src="assets/images/sundae.jpg" alt="Sundae">
+      <div class="info">
+        <h3>Ice Cream Sundae</h3>
+        <p>Vanilla ice cream with nuts, syrup & whipped cream</p>
+        <p class="price">₹149</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 🍹 Beverages -->
+    <div class="menu-card" data-name="Cold Coffee" data-price="119">
+      <img src="assets/images/cold-coffee.jpg" alt="Cold Coffee">
+      <div class="info">
+        <h3>Cold Coffee</h3>
+        <p>Refreshing chilled coffee with cream</p>
+        <p class="price">₹119</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-name="Mango Smoothie" data-price="139">
+      <img src="assets/images/mango-smoothie.jpg" alt="Mango Smoothie">
+      <div class="info">
+        <h3>Mango Smoothie</h3>
+        <p>Fresh mango blended with yogurt and honey</p>
+        <p class="price">₹139</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</section>
+
+
+
+ <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-about">
+      <h3>My Online Meal</h3>
+      <p>Delicious food delivered to your doorstep. Fresh, fast, and affordable.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Links -->
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#"><img src="assets/icons/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="assets/icons/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="assets/icons/twitter.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </div>
+
+  <p class="footer-bottom">© 2025 My Online Meal | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+
+
